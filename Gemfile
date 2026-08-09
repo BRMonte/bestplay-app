@@ -21,7 +21,7 @@ gem "solid_queue"
 gem "solid_cable"
 
 # Redis for country whitelist and VPNAPI response caching
-gem "redis", "~> 5.0"
+gem "redis", "~> 6.0"
 gem "connection_pool", "~> 2.4"
 
 # HTTP client for VPNAPI integration
